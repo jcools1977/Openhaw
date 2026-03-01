@@ -6,6 +6,7 @@ description: >
   conversation trajectory, and output quality — so it knows what it doesn't know
   before it's too late.
 version: 1.0.0
+author: J. DeVere Cooley
 metadata:
   openclaw:
     emoji: 🧠
